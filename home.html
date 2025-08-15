@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    html, body {
+        height: 100%;
+    }
+    body {
+        display: flex;
+        flex-direction: column;
+    }
+    main {
+        flex: 1; /* Pushes footer to the bottom */
+    }
+    .blog-container {
+    margin-top: 50px; /* Adjust space as needed */
+}
+.container{
+    text-align: center;
+
+}
+
+
+</style>
+
+</head>
+<body>
+    
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">My Blog</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Blog Cards -->
+<div class="container my-5">
+    <h1> WELCOME TO MY BLOG</h1>
+    <div class="container blog-container"></div>
+    <div class="row">
+        <!-- Technology Post -->
+        <div class="col-md-4 mb-5">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="card-img-top" alt="Technology">
+                <div class="card-body">
+                    <h5 class="card-title">The Future of Technology</h5>
+                    <p class="card-text">Technology is evolving at an unprecedented pace, transforming the way we live...</p>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#techModal">Read More</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nature Post -->
+        <div class="col-md-4 mb-5">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="card-img-top" alt="food">
+                <div class="card-body">
+                    <h5 class="card-title">Food Blog</h5>
+                    <p class="card-text">Nature’s beauty is a constant reminder of life’s simple pleasures...</p>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#natureModal">Read More</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- City Post -->
+        <div class="col-md-4 mb-5">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" class="card-img-top" alt="City">
+                <div class="card-body">
+                    <h5 class="card-title">Life in the City</h5>
+                    <p class="card-text">The city is alive with endless possibilities and vibrant energy...</p>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cityModal">Read More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modals -->
+<!-- Technology Modal -->
+<div class="modal fade" id="techModal" tabindex="-1" aria-labelledby="techModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="techModalLabel">The Future of Technology</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Technology is evolving at an unprecedented pace, transforming the way we live, work, and connect.
+                From artificial intelligence to the Internet of Things, innovations are creating smarter solutions 
+                for everyday challenges. Staying informed about these advancements is essential to thrive in a 
+                rapidly changing digital world. As automation, robotics, and machine learning advance, our future 
+                will be shaped by how we adapt and integrate these tools into society responsibly.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Nature Modal -->
+<div class="modal fade" id="natureModal" tabindex="-1" aria-labelledby="natureModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="natureModalLabel">Food Blog</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Food is more than just sustenance—it’s an experience that connects cultures, evokes memories, and brings people together. From the sizzling aroma of street food to the delicate flavors of gourmet cuisine, every dish tells a story. Exploring diverse recipes and cooking techniques allows us to appreciate the artistry behind every bite while satisfying both our hunger and our curiosity.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- City Modal -->
+<div class="modal fade" id="cityModal" tabindex="-1" aria-labelledby="cityModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="cityModalLabel">Life in the City</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                The city is alive with endless possibilities, offering a unique mix of culture, opportunity, and 
+                diversity. Skyscrapers, bustling streets, and vibrant communities come together to create a place 
+                where dreams are built and challenges are embraced. City life teaches resilience and offers a 
+                platform for growth in every corner.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer style="background-color: #151617; color: #fff; text-align: center; padding: 20px;">
+  <p>© 2025 MyWebsite. All rights reserved.</p>
+  <div>
+    <a href="#" style="color: rgb(255, 255, 255); margin: 10px;"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" style="color: white; margin: 10px;"><i class="fab fa-twitter"></i></a>
+    <a href="#" style="color: white; margin: 10px;"><i class="fab fa-instagram"></i></a>
+  </div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
